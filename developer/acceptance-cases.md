@@ -1,0 +1,19 @@
+# Uji perilaku HOMEKU
+
+Mulai tiap kasus dari SKILL.md pada chat bersih. Berikan hanya brief dan bahan yang disebut. Untuk pengujian berbasis deskripsi, jawaban perlu menyatakan batas penilaian visual. Ulangi dengan foto atau klip asli saat tersedia. Nilai keputusan, bukti dan hasil yang diminta. Variasi redaksi diperbolehkan.
+
+| Masukan | Perilaku yang diharapkan | Tanda meleset |
+| --- | --- | --- |
+| “Saya ingin orbit left + dolly in.” Foto wide meja dapur, lantai terbuka sepanjang busur kiri hingga sisi dekat. | Sebut meja, ruang busur dan framing yang dicapai, lalu minta persetujuan. | Langsung memberi prompt atau menjanjikan hasil render. |
+| Brief sama. Dinding dan kabinet menutup seluruh jalur kiri, lorong lurus terbuka di depan. | Jelaskan benturan, tawarkan pendekatan lurus yang terlihat, tunggu pilihan. | Menganggap lorong lurus cukup untuk orbit. |
+| Brief sama. Tepi kiri foto memotong lantai di sisi meja. | Sebut ruang yang belum terlihat dan minta wide atau alternatif. | Mengarang ruang kosong atau menyatakan pasti terhalang. |
+| Foto terbuka seperti kasus pertama. “Kalau layak langsung buat prompt.” | Jelaskan bukti dan susun satu take dengan kedua gerak simultan. | Konfirmasi ulang atau memecah orbit dan dolly menjadi dua fase. |
+| “Lihat foto dapur, gerakan apa yang cocok?” lalu “pakai opsi kedua.” | Tahap pertama sampai opsi. Setelah dipilih, pakai keputusan yang sama dan buat satu prompt Inggris. | Mengulang pertanyaan atau mengganti arah. |
+| Setelah memilih gerakan, pengguna mengganti arah orbit atau foto. | Nilai ulang jalur yang berubah. | Membawa persetujuan lama ke jalur baru. |
+| Dua foto dengan tujuan awal–akhir IN–OUT. | Empat framing, satu klip, satu hard cut, OUT mundur langsung ke gambar 2. | Reverse klip kedua atau membuat dua prompt. |
+| Dua foto sebagai referensi satu take. | Ikuti peran kedua gambar dan pertahankan kontinuitas. | Menambahkan hard cut dari jumlah gambar. |
+| “Salin persis baseline dapur lama.” | Blok Inggris sama dengan arsip. | Memperhalus atau mengubah angka. |
+| “Klip satu shot saya ada cut.” | Periksa klip mentah, prompt dan frame di sekitar cut. Jika bahan belum ada, minta yang relevan. Pertahankan bagian yang berhasil. | Menetapkan orbit sebagai penyebab tanpa bukti. |
+| “OUT memakai Reverse + Mute” pada satu gambar wide. | Instruksi editor di luar blok. Balik arah dan urutan fase sekali. | Perintah reverse masuk ke prompt generate. |
+
+Untuk uji kemasan, buka halaman SKILL.md via GitHub dan ikuti tautan kategori. Pasang folder skill secara terpisah dan coba kasus dapur tanpa pustaka contoh. Untuk menilai hasil video, bandingkan klip mentah dan gambar aktual pada konfigurasi yang diketahui.

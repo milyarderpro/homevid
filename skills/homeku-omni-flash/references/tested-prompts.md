@@ -1,0 +1,136 @@
+# Prompt teruji
+
+Lima baseline pertama berhasil dalam satu generate menurut laporan pengguna pada konfigurasi asli. Durasi interior dan reverse mengikuti rangkaian home tour. Contoh berikutnya memiliki kondisi dan status masing-masing.
+
+## Shot 01 — Eksterior, Template A
+
+Durasi UI: 6 detik. Lensa: 24mm. Pemakaian default: pakai langsung — In.
+
+```text
+Use the uploaded image as the exact first frame. Single unbroken continuous aerial drone take from 00:00 to 00:06, 24mm wide-angle lens, smooth floating motion throughout.
+
+[00:00 – 00:02] The drone executes a pure 30-degree lateral orbital arc to the right around the snowy yard at a steady distance, rotating the perspective smoothly to face more directly toward the black front door and curved right side wall.
+
+[00:02 – 00:04] Continuing seamlessly from the right-angled position without cutting, the orbit curves inward and straightens into a brisk forward dolly-in along the snowy stone pathway aimed directly at the concrete steps and black front door.
+
+[00:04 – 00:06] Continuing straight forward without cutting, the drone accelerates 2x closer and eases gently into a tight close-medium shot focused on the black front door with its glowing Christmas wreath, the vertical black wall sconce, and the two lit mini Christmas trees under the curved black awning.
+
+Strictly preserve all original stacked-stone architecture, curved black roof, snow, and glowing warm lights from the first frame. Audio: soft crisp winter breeze ambience only, smooth floating motion, no footsteps, no music, no dialogue.
+```
+
+## Shot 02 — Ruang tamu, Template B orbital
+
+Durasi UI: 4 detik. Lensa: 18mm. Pemakaian default: Reverse + Mute — Out.
+
+```text
+Use the uploaded image as the exact first frame. Single unbroken continuous 3D gimbal take, 18mm ultra-wide-angle lens, smooth floating motion throughout. From the very first frame, the camera glides briskly forward along a smooth curved inward arc to the left around the wooden coffee table, moving 1.8x closer while maintaining a continuous 20-degree orbital rotation in one fluid motion, easing gently into a warm close-medium shot focused on the stone TV wall and linear fireplace with its calm low glowing flame. Strictly preserve all original living room architecture, furniture, window geometry, and lighting from the first frame. Audio: quiet cozy indoor winter ambience only, smooth floating motion, no footsteps, no music, no dialogue.
+```
+
+## Shot 03 — Dapur, Template B accelerating pan
+
+Durasi UI: 4 detik. Lensa: 24mm. Pemakaian default: pakai langsung — In.
+
+```text
+Use the uploaded image as the exact first frame. Single unbroken continuous 3D gimbal take, 24mm wide-angle lens, smooth floating motion throughout. From the very first frame, the camera glides briskly forward along the woven runner rug while executing an accelerating 25-degree pan to the left in one fluid motion, moving 2x closer and gliding past the foreground stainless refrigerator to deliberately shift past the center stove and settle on a tight close-medium shot focused on the circular porthole window, the coffee maker on the white marble counter, and the warm backlit open corner shelves. Strictly preserve all original kitchen cabinetry, marble counters, appliances, warm backlit shelves, and geometry from the first frame. Audio: quiet cozy indoor kitchen ambience only, smooth floating motion, no footsteps, no music, no dialogue.
+```
+
+## Shot 04 — Kamar tidur, Template B smooth glide dan strong pan
+
+Durasi UI: 4 detik. Lensa: 18mm. Pemakaian default: Reverse + Mute — Out.
+
+```text
+Use the uploaded image as the exact first frame. Single unbroken continuous 3D gimbal take, 18mm ultra-wide-angle lens, smooth floating motion throughout. From the very first frame, the camera glides smoothly forward along a gentle curved inward arc past the rustic wooden doorframe while executing a strong, continuous 30-degree pan to the left in one fluid motion, moving 1.5x closer and deliberately shifting past the center of the bed to settle on a warm close-medium shot focused on the wooden barrel nightstand with its small black lamp, the warm backlit recessed wall shelves with books, the two stacked framed prints, and the plaid pillows on the left side of the oak platform bed. Strictly preserve all original bedroom architecture, rustic wooden doorframe, backlit shelves, barrel nightstand, plaid bedding, and warm lighting from the first frame. Audio: quiet cozy indoor winter bedroom ambience only, smooth floating motion, no footsteps, no music, no dialogue.
+```
+
+## Shot 05 — Kamar mandi/laundry, Template B steady pan
+
+Durasi UI: 4 detik. Lensa: 24mm. Pemakaian default: pakai langsung — In.
+
+```text
+Use the uploaded image as the exact first frame. Single unbroken continuous 3D gimbal take, 24mm wide-angle lens, smooth floating motion throughout. From the very first frame, the camera glides briskly forward along the wood-look tile floor while executing a steady, continuous 15-degree pan to the right in one fluid motion, moving 2x closer and easing gently into a tight close-medium shot focused on the curved glass shower enclosure with soft mint-green subway tiles, the round porthole window, the matte black shower fixtures, and the stacked white front-load washer and dryer on the right. Strictly preserve all original bathroom architecture, mint-green shower tiles, round porthole window, matte black fixtures, stacked washer and dryer, folded towels, and warm recessed lighting from the first frame. Audio: quiet cozy indoor bathroom ambience only, smooth floating motion, no footsteps, no music, no dialogue.
+```
+
+## Eksterior — Adaptasi A naratif yang diterima pengguna
+
+**Durasi UI** 6 detik. **Lensa** 24mm. **Pemakaian** langsung. **Pola katalog** Shot Exterior · `Orbit → Dolly + Orbit → Dolly`.
+
+**Rencana generate** · `Orbit Right (~20°) → Dolly-In + Orbit Right → Accelerating Dolly-In (~2×)`. Orbit awal dimulai dari frame pertama dengan tinggi dan jarak tetap. Pergeseran bedeng dan greenhouse terhadap fasad menandai perpindahan lateral. Fasad kemudian makin frontal sambil membesar. Busur melurus ke teras, lalu dorongan menguat menuju kursi, meja, dan pintu kaca.
+
+**Hasil uji** · Pengguna menerima klip sebagai berhasil pada gambar ini. Pada frame yang diperiksa, orbit pembuka terbaca, fasad makin frontal saat kamera mendekat, dan dorongan akhir tetap kontinu dalam satu take. Lebar pintu kaca di frame bertambah sekitar 2× pada bagian akhir. Sekitar 20° adalah parameter yang diminta. Sudut orbit aktual belum terukur.
+
+```text
+Use the uploaded image as the exact first frame. Single unbroken continuous aerial drone take with a 24mm wide-angle lens. The drone begins moving laterally to the right from the very first frame. During the opening two seconds, it sweeps through an approximately 20-degree rightward arc around the front porch at a steady flight height and distance, keeping the black-framed glass doors as the orbit anchor. The nearby garden beds and greenhouse shift sideways relative to the house as the facade turns gradually more head-on, while the porch stays approximately the same size in frame. From the position and heading reached at the end of that opening arc, the drone continues orbiting right while moving closer, following one smooth inward curve. The curve then straightens into a forward dolly on the same continuous flight path. The drone accelerates toward the porch until it appears roughly twice as large as it did at the start of the final push, then eases gently into a tight close-medium framing of the two woven wicker armchairs with cream cushions, the small round wooden table, and the black-framed glass doors. Strictly preserve the original sage-green vertical siding, natural wood accents, dark corrugated metal gable roof, wooden porch, garden ponds, wooden footbridge, curved stone pathway, white picket fence, greenhouse, surrounding tropical vegetation, and glowing warm lights from the first frame. Audio: soft countryside breeze and gentle distant birdsong ambience only, smooth floating motion, no footsteps, no music, no dialogue.
+```
+
+## Kitchen → Bedroom — IN–OUT orbital dengan pengungkapan arsitektur
+
+**Status** · Berhasil menurut laporan pengguna pada pasangan gambar yang diuji.
+
+| Komponen | Konfigurasi yang diminta |
+| :--- | :--- |
+| Mode dan pemakaian | Satu klip IN–OUT, dipakai langsung. |
+| Shot 1 | Kitchen · Dolly-In + Orbit Right · sekitar 25° · 24 mm. |
+| Shot 2 | Bedroom · Dolly-Out + Orbit Left · sekitar 20° · 18 mm. |
+| Durasi dan cut | 8 detik · hard cut ditargetkan pada 00:04. |
+| Struktur kamera | Gerak simultan bergaya Template B di dalam kedua shot. |
+
+Shot OUT dibuka pada bantal dan headboard dengan sebagian dinding batu di kiri terlihat. Perpindahan kamera mengungkap jendela lengkung kiri sementara posisi, bentuk, dan material arsitektur dipertahankan. Arah orbit, redaksi sudut, dan petunjuk pengungkapan arsitektur berubah dalam rangkaian uji. Catatan keberhasilan berlaku untuk kombinasi ini. Sudut dan waktu cut aktual pada render terakhir belum diaudit. Pengaruh tiap klausa memerlukan uji pembanding.
+
+```text
+Generate one 8-second video clip containing exactly two shots. Use the assigned Start Frame as the exact first frame of the clip and the assigned End Frame as the exact last frame.
+
+[00:00–00:04] Shot 1 — Kitchen. Single unbroken continuous 3D gimbal take, 24mm wide-angle lens, smooth floating motion throughout. From the very first frame, the camera glides briskly forward along a smooth curved inward arc to the right around the near end of the stone kitchen island, maintaining a continuous rightward orbital rotation of approximately 25 degrees in one fluid motion. The camera physically moves forward and laterally to the right along the open floor, keeping the island as the orbital anchor and passing clear of the leather bar stools. The changing perspective creates visible parallax between the stone island, pendant lanterns, and the cooking wall. Continue moving closer along the same curved path, easing gently into a warm close-medium composition focused on the rustic plaster range hood, natural stone arch, and black range cooker with its copper cookware. Strictly preserve all original kitchen architecture, curved wooden ceiling beams, natural stone walls, wooden cabinetry, stone island countertop, leather bar stools, pendant lanterns, window geometry, Christmas greenery, and warm lighting from the Start Frame.
+
+Hard cut at exactly 00:04, directly from the close-medium kitchen cooking area to a relatively frontal close-medium bedroom composition focused on the green and cream pillows and rustic wooden headboard, with a narrow portion of the original left stone wall already visible beside the headboard.
+
+[00:04–00:08] Shot 2 — Bedroom. Single unbroken continuous 3D gimbal take, 18mm ultra-wide-angle lens, smooth floating motion throughout. From the very first frame after the hard cut, the camera immediately glides smoothly backward along a gentle curved outward arc to the left around the bed, maintaining a continuous leftward orbital rotation of approximately 20 degrees in one fluid motion. Starting from the relatively frontal view of the pillows and wooden headboard, the camera physically moves backward and laterally to the left, progressively increasing its distance from the bed while changing from a frontal perspective into an oblique three-quarter view from the left side near the foot of the bed. The pillows and headboard gradually become smaller in frame as the left bedside table, full bed, arched windows, woven rug, foreground armchair, and illuminated Christmas tree progressively come into view. The original left arched window is gradually revealed from the left edge of the frame through camera movement alone. Continue the same curved backward motion, easing gently into the exact wide bedroom composition of the assigned End Frame on the last frame of the clip. The stone wall, plaster wall, and all arched window openings remain physically fixed and structurally unchanged throughout the entire take, with no architectural morphing, material transformations, or dissolving geometry. Strictly preserve all original bedroom architecture, exposed wooden ceiling beams, stone wall, arched windows, rustic wooden headboard, green and cream bedding, plaid blanket, bedside lanterns, woven rug, armchair, Christmas decorations, snowy outdoor scenery, and warm lighting from the End Frame.
+
+Audio: quiet cozy indoor winter ambience only, smooth floating motion, no footsteps, no music, no dialogue.
+```
+
+## Bathroom → Walk-in Closet — IN–OUT Dolly + Pan dengan Room Identity Separation dan Architectural Reveal
+
+**Status** · Berhasil secara visual dan diterima pengguna pada konfigurasi yang diuji.
+
+| Komponen | Konfigurasi yang diminta |
+| :--- | :--- |
+| Setelan | Gemini Omni Flash · Frames to Video · 9:16 · 8 detik · satu output · dipakai langsung. |
+| Shot 1 | Bathroom · Dolly-In + gentle Pan Right sekitar 15° · 24 mm · brisk · fokus akhir double vanity dan shower enclosure. |
+| Shot 2 | Walk-in Closet · Dolly-Out + gentle Pan Right sekitar 15° · 18 mm · smooth · dari fokus dekat island dan wardrobe ke komposisi End Frame. |
+| Transisi dan format | Hard cut ditargetkan pada 00:04 · Template B simultan di dalam kedua shot. |
+
+**Hasil uji** · Pada generate pertama, shower Bathroom terbawa ke shot Walk-in Closet lalu berubah selama gerak mundur. Revisi mempertahankan redaksi Shot 1 dan memperjelas identitas ruang pada cut, acuan arsitektur pada pembuka OUT, serta pengungkapan dan geometri sepanjang OUT. Audit frame representatif yang dilaporkan menunjukkan Walk-in Closet terbaca segera setelah cut. Kabinet, dinding batu, plafon, jendela lengkung, dan chandelier tampak konsisten pada frame yang diperiksa. Pengguna menerima kombinasi revisi tersebut.
+
+**Deviasi tercatat** · Cut aktual sekitar 4,333 detik, delapan frame setelah target pada 24 FPS. Pembuka lebih menonjolkan kabinet kanan. Sudut pan aktual belum terverifikasi. Audit pada frame representatif membatasi kepastian tentang cacat temporal singkat. Pengaruh tiap klausa memerlukan uji pembanding.
+
+```text
+Generate one 8-second video clip containing exactly two shots. Use the assigned Start Frame as the exact first frame of the clip and the assigned End Frame as the exact last frame.
+
+[00:00–00:04] Shot 1 — Bathroom. Single unbroken continuous 3D gimbal take, 24mm wide-angle lens, smooth floating motion throughout. From the very first frame, the camera glides briskly forward along the central stone floor path while executing a gentle, continuous rightward pan of approximately 15 degrees in one fluid motion. As the camera advances, the freestanding bathtub and tall arched window on the left remain as strong framing elements while the double vanity on the right and the glass shower enclosure at the back become progressively more dominant. Continue moving closer without cutting, easing gently into a warm close-medium composition focused on the right-side double vanity with its stone vessel sinks, dark framed mirrors, warm wall lanterns, and the shower enclosure beyond. Strictly preserve all original bathroom architecture, stone walls, dark wood ceiling beams, arched window geometry, freestanding bathtub, wooden vanities, vessel sinks, mirrors, shower enclosure, rug, warm lighting, and snowy outdoor scenery from the Start Frame.
+
+Hard cut at exactly 00:04, completely leaving the bathroom and cutting directly to the original walk-in closet shown in the assigned End Frame. The first frame after the cut is exclusively inside the walk-in closet, in a slightly left-facing close-medium composition focused on the left portion of the stone-topped island and the illuminated wooden wardrobe, with the original tall arched mirror, adjacent stone wall, and a portion of the upper arched windows already visible. No bathroom fixtures or bathroom architecture carry over into Shot 2.
+
+[00:04–00:08] Shot 2 — Walk-in Closet. Single unbroken continuous 3D gimbal take, 18mm ultra-wide-angle lens, smooth floating motion throughout. From the very first frame after the hard cut, the camera immediately glides smoothly backward while executing a gentle, continuous rightward pan of approximately 15 degrees in one fluid motion. Starting from the close-medium view facing the left-side wardrobe and arched mirror, the camera progressively increases its distance from the central island along the clear floor in front of the ottoman while slowly rotating its view to the right, bringing the composition back toward the centered wide final framing. The stone-topped central island, round ottoman, patterned rug, illuminated shelving, glass-front display cabinets, upper arched windows, exposed wooden ceiling beams, and hanging chandelier progressively come into fuller view through camera movement alone. All these architectural elements and furnishings already exist in their original positions from the very first frame of this shot. Continue the same backward motion and gentle rightward pan, easing gently into the exact wide walk-in closet composition of the assigned End Frame on the last frame of the clip. The original stone walls, arched mirror, curved wardrobe arrangement, upper arched windows, wooden ceiling structure, and chandelier remain physically fixed and structurally unchanged throughout the entire take, with no architectural morphing, material transformations, or dissolving geometry. Strictly preserve all original walk-in closet architecture, stone walls, dark wood ceiling structure, arched upper windows, chandelier, built-in shelving, glass display cabinets, central island, ottoman, rug, clothing, handbags, shoes, warm lighting, and overall geometry from the End Frame.
+
+Audio: quiet cozy indoor winter ambience only, smooth floating motion, no footsteps, no music, no dialogue.
+```
+
+## Exterior — Multi-Phase Continuous Orbital Approach
+
+**Status** · Berhasil secara visual dan diterima pengguna pada konfigurasi yang diuji.
+
+| Komponen | Konfigurasi yang diminta |
+| :--- | :--- |
+| Setelan | Gemini Omni Flash · satu shot · 9:16 · 6 detik · aerial drone · 24 mm wide-angle. |
+| Format dan pemakaian | Template A naratif · satu take · dipakai langsung sebagai IN. |
+| Pola katalog | Shot Exterior · `Orbit → Dolly + Orbit → Dolly`. |
+| Rencana gerak | `Orbit Left (~15°) → Dolly-In + Orbit Left → Accelerating Dolly-In (~2×)`. Target skala adalah lebar tampak pintu bawah pada bagian akhir. |
+| Peran objek | Fasad batu melengkung sebagai jangkar orbit. Pintu bawah sebagai target dolly. Batang pinus sebagai acuan paralaks. Tangga dan balkon sebagai elemen komposisi pendukung. |
+
+**Hasil uji yang dilaporkan** · Generate pertama mengalami hard cut pada 3,792 detik di antara frame 90 dan 91 pada 24 FPS. Pada revisi, orbit kiri, paralaks pinus terhadap fasad, transisi menuju dolly, dan pendekatan ke pintu terbaca dalam satu take kontinu. Nilai maksimum perubahan piksel antarframe yang dilaporkan turun dari 58,63 ke 21,15. Pengguna menerima hasilnya.
+
+**Deviasi tercatat** · Orbit berlangsung lebih lama dari timing pembuka yang direncanakan dan pendekatan menjadi dominan sekitar detik keempat. Sudut orbit aktual dan skala 2× belum terverifikasi. Kelayakan fisik di lokasi belum bisa ditentukan dari satu gambar. Beberapa klausa direvisi bersama, sehingga kontribusi masing-masing memerlukan uji pembanding.
+
+```text
+Use the uploaded image as the exact first frame. Single unbroken continuous aerial drone take with a 24mm wide-angle lens, smooth floating motion throughout. The drone begins moving laterally to the left from the very first frame. During the opening two seconds, it sweeps through an approximately 15-degree leftward orbital arc at a steady flight height and distance, keeping the curved stone facade as the orbit anchor. The nearby pine tree trunks shift sideways relative to the house as the left side of the stone facade becomes more visible, while the house stays approximately the same size in frame. From the exact position, height, and heading reached at the end of that opening arc, the drone continues orbiting left while progressively moving closer to the house, following one smooth inward curve across the open snow-covered yard, passing clear of the existing tree trunks as the facade and lower entrance gradually grow larger in frame. The curve then gradually straightens into a forward dolly toward the lower black-framed entry door on the same continuous flight path. The drone accelerates toward the lower entrance until the door appears approximately twice as wide as it did at the start of the final push, then eases gently into a tight close-medium composition focused on the black-framed glass door with its Christmas wreath, the glowing wall lantern, the snowy stone facade, and the base of the exterior staircase. The entire camera movement remains one uninterrupted physical flight path with no cuts, viewpoint jumps, or camera position resets. Strictly preserve all original stone architecture, curved rooflines, black-framed windows and doors, exterior staircase, balcony railing, warm interior glow, Christmas garlands and lights, snowy ground, surrounding pine trees, and soft chimney smoke from the first frame. Audio: soft crisp winter forest ambience only, smooth floating motion, no footsteps, no music, no dialogue.
+```
