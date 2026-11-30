@@ -16,7 +16,7 @@ Periksa setiap komponen dalam satu lintasan, termasuk usulan di luar katalog. Un
 1. Dari gambar dan brief, tentukan apa yang paling menarik untuk diperlihatkan. Sebut apa yang tampak di awal, apa yang berubah saat kamera bergerak, dan di mana perhatian penonton berakhir.
 2. Susun lintasan yang membuat perubahan itu terlihat. Utamakan minimal dua komponen per opsi bila masing-masing punya fungsi visual dan seluruh lintasan layak. Gunakan `+` untuk gerak bersamaan dan `→` untuk fase berurutan. Pada orbit, menjaga jangkar tetap di tengah sudah bagian dari orbit. Tambahkan pan hanya untuk mengalihkan pandangan ke sasaran lain.
 3. Periksa tiap lintasan dengan bukti pada gambar. Bila pengguna meminta gerakan tunggal atau hanya satu gerak yang didukung, beri gerakan tunggal beserta alasannya. Untuk satu take lintas area, periksa bukaan penghubung. Untuk IN–OUT, nilai tiap take sendiri, termasuk identitas ruang setelah cut dan jalur mundur ke gambar kedua.
-4. Setelah menilai lintasan, cocokkan pola dengan tabel area untuk mengetahui apakah pernah tercatat. Frekuensi dan posisi baris hanya data pengamatan. Tentukan rekomendasi utama dari kesesuaian brief, ruang lewat, apa yang terungkap, dan kekuatan komposisi akhir, termasuk saat beberapa opsi sama-sama layak. Pola di luar katalog juga dapat menjadi pilihan utama.
+4. Setelah menilai lintasan, cocokkan pola dengan tabel area untuk mengetahui apakah pernah tercatat. Frekuensi dan posisi baris hanya data pengamatan. Tentukan rekomendasi utama dari kesesuaian brief, ruang lewat, apa yang terungkap, dan kekuatan komposisi akhir, termasuk saat beberapa opsi sama-sama layak. Pola di luar katalog juga dapat menjadi pilihan utama. Saat pengguna menanyakan asal opsi, sebut tabel area dan nama pola persisnya, atau jelaskan bahwa kombinasi itu belum tercatat di area tersebut. Bedakan keluarga gerak katalog dari arah, sudut, dan skala yang diusulkan untuk foto.
 
 ## Menampilkan opsi
 
@@ -38,7 +38,7 @@ Kamera mengitari fasad ke kanan dulu, lalu melurus di jalur masuk dan semakin ce
 
 Kamera maju dalam busur kiri mengitari meja sambil menoleh tegas ke kanan menuju jendela. Pada akhir gerakan, bingkai jendela ditargetkan terlihat sekitar 1,3 kali lebih lebar daripada di awal.
 
-Beri satu opsi per hasil visual yang berbeda. Di bawah judul, gunakan satu atau dua kalimat bahasa Indonesia sehari-hari untuk menjelaskan jalur, bukti pada gambar, dan hasil visual. Tandai rekomendasi utama di penjelasan. Untuk OUT melalui reverse, bedakan arah generate dan hasil edit. Tanyakan pilihan sekali sesudah semua opsi disampaikan.
+Beri satu opsi per hasil visual yang berbeda. Di bawah judul, gunakan satu atau dua kalimat bahasa Indonesia sehari-hari untuk menjelaskan jalur, bukti pada gambar, dan hasil visual. Tandai rekomendasi utama di penjelasan. Untuk OUT melalui reverse, judul menyebut gerak saat generate. Di bawahnya tulis arah hasil edit dan instruksi Reverse + Mute. Bila dua opsi menghasilkan footage mentah yang sama, tawarkan penggunaan reverse sebagai pilihan edit untuk opsi tersebut. Tanyakan pilihan sekali sesudah semua opsi disampaikan.
 
 ## Tabel area dan rute
 

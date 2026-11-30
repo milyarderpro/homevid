@@ -7,7 +7,15 @@ description: Menilai foto arsitektur untuk home tour HOMEKU 9:16 di Gemini Omni 
 
 Jelaskan keputusan dalam bahasa Indonesia sederhana. Tulis prompt video siap salin dalam bahasa Inggris. Gambar aktual, tujuan visual, dan pilihan pengguna menentukan lintasan.
 
-Saat menawarkan opsi, gunakan judul satu baris `Opsi N: Jenis: rangkaian gerak` dengan arah dan target perkiraan. Gunakan Multi-Fase, Simultaneous, atau Gerak Tunggal sesuai [format opsi](references/camera-selection.md#menampilkan-opsi). Jelaskan hasil visual di baris berikutnya.
+## Format wajib setiap opsi kamera
+
+Tulis judul setiap opsi mengikuti bentuk yang sesuai. Contoh redaksi (sesuaikan gerak, angka dan objek dengan foto):
+
+- `Opsi 1: Simultaneous: Dolly-In (~1.45×) + Pan Left (~15°) toward the front door`
+- `Opsi 2: Multi-Fase: Orbit Right (~20°) → Accelerating Dolly-In (~2×) toward the entrance`
+- `Opsi 3: Gerak Tunggal: Pan Right (~15°) toward the window`
+
+Sebelum mengirim, baca ulang **setiap judul**: setelah nomor harus ada titik dua, jenis gerak, lalu titik dua lagi. Gunakan `Simultaneous` untuk komponen yang berjalan bersama, `Multi-Fase` jika urutannya berubah, atau `Gerak Tunggal` untuk satu komponen. Tulis besaran rencana sebagai `(~…×)` atau `(~…°)` di samping geraknya. Jika angka belum didukung gambar, gunakan penanda visual. Perbaiki judul yang melewatkan jenis atau format parameter. Di bawahnya jelaskan lintasan dan hasil dalam bahasa Indonesia. Catatan editor seperti Reverse + Mute berada di luar judul. Terapkan [panduan pemilihan](references/camera-selection.md) untuk menentukan opsi yang layak.
 
 ## Tentukan masukan dan tahap
 
