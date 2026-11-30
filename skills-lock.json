@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "skills": {
+    "ai-cinematic-shot-designer": {
+      "source": "RICKY556677/ai-film-skills",
+      "commit": "dd9add981f04b914fc3355b7afed3953604261fa",
+      "sourceType": "github",
+      "skillPath": "skills/ai-cinematic-shot-designer/SKILL.md",
+      "computedHash": "893287127492d1fb459893a408a31bd6bf713e426e63178870f848d1fef41304"
+    },
+    "gemini-omni-flash": {
+      "source": "jggomez/gemini-omni-video-skills",
+      "commit": "51e5d33d26412bc61b8d5a14f0308528dcca9761",
+      "sourceType": "github",
+      "skillPath": "skills/gemini-omni-flash/SKILL.md",
+      "computedHash": "87b864c43d910db134a3ef081bf61630a349560a99d0b21f85025095233745b9"
+    },
+    "gemini-omni-prompt-architect": {
+      "source": "jggomez/gemini-omni-video-skills",
+      "commit": "51e5d33d26412bc61b8d5a14f0308528dcca9761",
+      "sourceType": "github",
+      "skillPath": "skills/gemini-omni-prompt-architect/SKILL.md",
+      "computedHash": "5649b83c63b232b505f64b7c514dd1cf8a58687c198d493d8d1b3ec8e5d00958"
+    },
+    "image": {
+      "source": "smixs/visual-skills",
+      "commit": "61a60d317f0fa0c3dc98902e58a7cb178838ae3f",
+      "sourceType": "github",
+      "skillPath": "image/SKILL.md",
+      "computedHash": "cfc8fe0d1fe11bcb59bfa685e7727a9b93ad021e56328e39effd60ac7db84c13"
+    },
+    "multiclip-continuity": {
+      "source": "raphaelbgr/ai-video-prompting",
+      "commit": "7c56aac4e2890b19008cbec2860195e2688ea7e3",
+      "sourceType": "github",
+      "skillPath": "skills/multiclip-continuity/SKILL.md",
+      "computedHash": "b53baffa80529370158d5b31b88745750cc5ab2ddeb3af104bcd5b0f55140f9e"
+    },
+    "veo-flow-prompting": {
+      "source": "raphaelbgr/ai-video-prompting",
+      "commit": "7c56aac4e2890b19008cbec2860195e2688ea7e3",
+      "sourceType": "github",
+      "skillPath": "skills/veo-flow-prompting/SKILL.md",
+      "computedHash": "1aec1c727f4198a138a8e50748062600fa781cec49977a4c43b11c7f4e7c08c4"
+    },
+    "video": {
+      "source": "smixs/visual-skills",
+      "commit": "61a60d317f0fa0c3dc98902e58a7cb178838ae3f",
+      "sourceType": "github",
+      "skillPath": "video/SKILL.md",
+      "computedHash": "0ca72ea257888dc9c3b5180d61a1ea8856f6c1a4e75b97291b508861f850167f"
+    }
+  }
+}
