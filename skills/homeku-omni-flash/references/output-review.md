@@ -75,4 +75,4 @@ Jika bahan cukup, tampilkan:
 
 Jika gambar atau posisi target belum dapat dipastikan dan memengaruhi revisi, minta bahan yang menentukan itu sebelum mengarang prompt baru.
 
-Ubah satu bagian atau kelompok klausa yang berkaitan dengan gejala, sambil mempertahankan bagian yang sudah berhasil. Jangan menawarkan banyak varian atau pengujian berulang secara otomatis. Percobaan tambahan hanya dilakukan untuk masalah yang belum terselesaikan atau atas permintaan pengguna.
+Jika revisi memerlukan penggantian pola, kembali ke [pemilihan kamera](camera-selection.md) dan periksa tabel area sebelum mengusulkannya. Ubah satu bagian atau kelompok klausa yang berkaitan dengan gejala, sambil mempertahankan bagian yang sudah berhasil. Jangan menawarkan banyak varian atau pengujian berulang secara otomatis. Percobaan tambahan hanya dilakukan untuk masalah yang belum terselesaikan atau atas permintaan pengguna.
