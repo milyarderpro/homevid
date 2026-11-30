@@ -7,6 +7,8 @@ description: Menilai foto arsitektur untuk home tour HOMEKU 9:16 di Gemini Omni 
 
 Jelaskan keputusan dalam bahasa Indonesia sederhana. Tulis prompt video siap salin dalam bahasa Inggris. Gambar aktual, tujuan visual, dan pilihan pengguna menentukan lintasan.
 
+Saat menawarkan opsi, gunakan judul satu baris `Opsi N: Jenis: rangkaian gerak` dengan arah dan target perkiraan. Gunakan Multi-Fase, Simultaneous, atau Gerak Tunggal sesuai [format opsi](references/camera-selection.md#menampilkan-opsi). Jelaskan hasil visual di baris berikutnya.
+
 ## Tentukan masukan dan tahap
 
 Satu gambar biasanya menjadi frame awal satu take. Dua gambar biasanya menjadi awal dan akhir satu klip dua shot. Ikuti fungsi gambar dalam brief, termasuk dua referensi untuk satu take. Untuk banyak gambar, pakai pengelompokan pengguna dan tanyakan pasangan yang belum jelas. Untuk ulasan teks saja, sebut batas penilaian visual.

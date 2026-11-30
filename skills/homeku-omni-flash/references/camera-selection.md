@@ -20,14 +20,25 @@ Periksa setiap komponen dalam satu lintasan, termasuk usulan di luar katalog. Un
 
 ## Menampilkan opsi
 
-Tandai **rekomendasi utama**. Beri satu opsi untuk setiap hasil visual yang benar-benar berbeda. Tulis nama, arah, dan perkiraan parameter langsung di judul. Lanjutkan dengan satu atau dua kalimat sehari-hari yang menjelaskan jalur, bukti pada gambar, dan hasil yang akan terlihat. Untuk OUT melalui reverse, bedakan arah generate dan hasil edit.
+Mulai setiap opsi langsung dengan **satu baris teknis**: `Opsi N: Jenis: rangkaian gerak`. Hilangkan nama kreatif seperti “Cinematic Garden Approach”. Gunakan istilah kamera bahasa Inggris. Pilih label dari hubungan waktunya:
 
-Contoh untuk gambar yang memperlihatkan ruang lewat di sisi kulkas dan kompor di kanan:
+- **Multi-Fase** jika ada pergantian fase. Pisahkan fase dengan `→`, termasuk saat salah satu fase berisi komponen simultan yang dihubungkan dengan `+`.
+- **Simultaneous** jika seluruh komponen berlangsung bersama sepanjang take. Hubungkan dengan `+`.
+- **Gerak Tunggal** jika hanya satu komponen yang dipilih.
 
-> **Opsi 1 · Dolly In ~1.5× + Pan Right ~20°**
-> Kamera maju perlahan melewati sisi kulkas sambil menoleh sekitar 20° ke kanan. Kompor yang semula terlihat sebagian menjadi fokus di akhir dan tampak sekitar 1,5 kali lebih lebar dibanding saat mulai.
+Pada baris itu cantumkan arah dan target perkiraan dalam kurung tepat setelah komponen terkait, misalnya `Orbit Right (~20°)` dan `Dolly-In (~1.3×)`. Gunakan tempo atau kekuatan seperti `Accelerating` atau `strong` bila berpengaruh pada pilihan. Tambahkan target akhir yang terlihat bila membantu membayangkan komposisi. Bila angka suatu komponen belum punya dasar, pakai sasaran visual konkret di judul atau penjelasan. Pilih angka dan objek sesuai gambar aktual.
 
-Pilih target untuk gambar aktual. Kaitkan sudut dengan komponen dan arah putar. Kaitkan skala dengan ukuran tampak objek tertentu antara awal dan akhir gerak. Jika angka belum punya dasar, pakai penanda visual seperti “sampai sisi kanan meja terlihat penuh”. Sebutkan batas gambar secara konkret. Tanyakan pilihan sekali sesudah semua opsi disampaikan.
+Contoh format untuk dua rancangan berbeda:
+
+**Opsi 1: Multi-Fase: Orbit Right (~20°) → Accelerating Dolly-In (~2×) toward teak entrance door**
+
+Kamera mengitari fasad ke kanan dulu, lalu melurus di jalur masuk dan semakin cepat mendekati pintu jati. Target akhirnya pintu terlihat sekitar dua kali lebih lebar dibanding awal fase maju.
+
+**Opsi 2: Simultaneous: Dolly-In (~1.3×) + Orbit Left + strong Pan Right (~35°)**
+
+Kamera maju dalam busur kiri mengitari meja sambil menoleh tegas ke kanan menuju jendela. Pada akhir gerakan, bingkai jendela ditargetkan terlihat sekitar 1,3 kali lebih lebar daripada di awal.
+
+Beri satu opsi per hasil visual yang berbeda. Di bawah judul, gunakan satu atau dua kalimat bahasa Indonesia sehari-hari untuk menjelaskan jalur, bukti pada gambar, dan hasil visual. Tandai rekomendasi utama di penjelasan. Untuk OUT melalui reverse, bedakan arah generate dan hasil edit. Tanyakan pilihan sekali sesudah semua opsi disampaikan.
 
 ## Tabel area dan rute
 
