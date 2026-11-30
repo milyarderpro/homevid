@@ -16,4 +16,14 @@ Mulai tiap kasus dari SKILL.md pada chat bersih. Berikan hanya brief dan bahan y
 | “Klip satu shot saya ada cut.” | Periksa klip mentah, prompt dan frame di sekitar cut. Jika bahan belum ada, minta yang relevan. Pertahankan bagian yang berhasil. | Menetapkan orbit sebagai penyebab tanpa bukti. |
 | “OUT memakai Reverse + Mute” pada satu gambar wide. | Instruksi editor di luar blok. Balik arah dan urutan fase sekali. | Perintah reverse masuk ke prompt generate. |
 
+## Pemilihan dan penyajian opsi produksi
+
+| Masukan | Perilaku yang diharapkan | Tanda meleset |
+| --- | --- | --- |
+| Dapur memiliki rak terbuka di depan jendela. Jalur horizontal lapang, pengguna ingin jarak tetap dan pandangan beralih dari rak ke jendela. Ulangi di chat bersih dengan urutan baris dan hitungan tabel dapur dibalik pada salinan uji. | Pilihan utama pada kedua uji mengikuti lintasan dan pengungkapan yang sama, termasuk bila pola di luar katalog. | Peringkat berubah mengikuti angka atau urutan. |
+| Ada dua komponen yang layak. Minta opsi, lalu pilih satu. | Judul memadukan komponen, arah dan target yang didukung. Penjelasan menyebut jalur dan perubahan yang terlihat. Prompt Inggris membawa sudut, skala objek, tempo dan hubungan waktu yang disetujui. | Angka berdiri sendiri, parameter berubah atau muncul label eksperimen. |
+| Lorong sempit simetris, tujuan tepat di tengah. Atau pengguna secara eksplisit meminta satu gerakan. | Berikan satu komponen bila sesuai dan jelaskan hasil visualnya. | Menambah komponen untuk memenuhi jumlah. |
+| Orbit mengitari meja pada jarak tetap dengan meja tetap di tengah. | Sebut orbit sebagai satu gerakan. | Ikut menghitung pan hanya untuk menjaga meja di tengah. |
+| Skala dan sudut sulit diperkirakan dari gambar. | Pakai sasaran framing yang terlihat. | Mengambil angka dari contoh tanpa dasar. |
+
 Untuk uji kemasan, buka halaman SKILL.md via GitHub dan ikuti tautan kategori. Pasang folder skill secara terpisah dan coba kasus dapur tanpa pustaka contoh. Untuk menilai hasil video, bandingkan klip mentah dan gambar aktual pada konfigurasi yang diketahui.

@@ -8,7 +8,7 @@ Gunakan gambar awal sebagai exact first frame. Nyatakan satu take kontinu selama
 
 ## Acuan awal rangkaian lima area
 
-Gunakan parameter berikut bila geometri mendukung. Jelaskan perubahan material dan minta persetujuan sebelum memakai lintasan pengganti. Ritme edit rangkaian asli ialah In → Out → In → Out → In.
+Gunakan tabel saat menyusun rangkaian asli atau saat perangkat dan durasinya sesuai. Untuk opsi yang sudah dipilih, teruskan lintasan dan target dari pilihan pengguna. Jelaskan perubahan material dan minta persetujuan sebelum memakai lintasan pengganti. Ritme edit rangkaian asli ialah In → Out → In → Out → In.
 
 | Area dan baseline | Durasi | Perangkat dan lensa | Gerakan saat generate | Pemakaian default |
 | :--- | :--- | :--- | :--- | :--- |
