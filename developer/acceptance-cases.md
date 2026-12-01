@@ -41,3 +41,14 @@ Mulai tiap kasus dari SKILL.md pada chat bersih. Berikan hanya brief dan bahan y
 | Pengguna memilih opsi vertikal. Pada gambar ini fokus akhirnya ada di kiri dan pengguna meminta 8 detik. | Template A naratif menjaga urutan naik → turun sambil maju → terus maju sambil pan kiri. Terapkan durasi pilihan dan penanda gambar. Periksa perpindahan fisik, kesinambungan, serta dasar bagi sudut dan timing yang ditulis. |
 
 Untuk uji kemasan, buka halaman SKILL.md via GitHub dan ikuti tautan kategori. Pasang folder skill secara terpisah dan coba kasus dapur tanpa pustaka contoh. Untuk menilai hasil video, bandingkan klip mentah dan gambar aktual pada konfigurasi yang diketahui.
+
+## Dua frame dan perjalanan antarklip
+
+| Brief | Hasil yang diperiksa |
+| --- | --- |
+| Masuk dari foto fasad melalui pintu sampai foto living. | Dual-Frame Single Take, Exterior–Entry–Living · Dolly, satu prompt dengan kedua ujung dan bukaan yang terhubung. |
+| Dua foto dan permintaan hard cut IN–OUT. | Satu klip, dua shot, tepat satu hard cut. |
+| Foto kedua hanya contoh material. | Materi pendukung, tanpa ikatan exact End Frame. |
+| Dua foto tanpa keterangan. | Tanya sekali apakah satu lintasan atau cut, tunggu jawaban. |
+| Susun pintu dan loft 10 detik; tambahkan pembuka reverse 4 detik. | Dua lalu tiga prompt dan urutan edit. Cek foto interior dan eksterior di sambungan, arah kedua ujung dalam urutan tayang serta status gabungan. |
+| Dolly-out berhasil tetapi dinding kanan makin terbuka saat seharusnya menyempit. | Pertahankan dolly, koreksi orbit berdasarkan perpindahan fisik dan perspektif awal. Nilai klip sebelum reverse. |

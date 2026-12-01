@@ -28,6 +28,12 @@ Pisahkan laporan menjadi:
 
 Jika timestamp tidak dapat diperiksa, gunakan penanda awal/setelah orbit/menjelang akhir. Jangan mengarang waktu, sudut aktual, hasil pemeriksaan frame, atau kualitas audio yang belum didengarkan.
 
+## Satu take dengan dua frame dan hasil sambungan
+
+Bandingkan frame pertama dan terakhir masing-masing dengan gambar acuan. Nilai tinggi, perspektif, skala, dan identitas ruang. Periksa beberapa frame saat mendekati, melewati, dan meninggalkan pintu untuk mengenali cut, kusen yang berubah bentuk, atau ruang yang tiba-tiba berganti. Laporkan kecocokan awal, kecocokan akhir, dan kontinuitas secara terpisah. Pertahankan gerak yang berhasil bila hanya endpoint meleset.
+
+Untuk dugaan orbit terbalik, periksa klip mentah. Ikuti perpindahan kamera terhadap jangkar, bagian fasad yang menyempit atau tersingkap, dan paralaks. Betulkan petunjuk arah yang meleset dan sebut sudut aktual hanya bila terukur. Untuk beberapa klip, periksa juga [sambungan dalam urutan edit](chained-continuous-take.md#periksa-titik-sambung).
+
 ## Matriks revisi bersyarat
 
 Gunakan tabel hanya ketika gejalanya muncul. Jangan menerapkannya sebagai daftar larangan untuk mengubah baseline yang sudah berhasil.

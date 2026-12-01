@@ -14,3 +14,7 @@ Sajikan **rencana terpilih** dan **prompt siap generate**. Di luar blok, cantumk
 Sebut tinggi awal, patokan tinggi yang terlihat, dan perubahan perspektif yang diharapkan. Contohnya, saat kamera naik, permukaan kasur di balik pagar loft makin terlihat. Untuk kenaikan vertikal murni, pertahankan posisi horizontal serta panjang fokus sesuai rencana. Beri fase naik waktu yang cukup agar terbaca. Lanjutkan fase berikutnya dari posisi, elevasi dan arah pandang terakhir, lalu tetapkan penanda untuk akhir penurunan, misalnya tinggi meja dapur.
 
 Untuk sensasi terbang di dalam rumah, jelaskan perpindahan fisik sudut pandang kamera. Bila penyebutan drone membuat perangkat muncul di gambar, gunakan redaksi `Single unbroken continuous 3D gimbal take` dan arahkan agar hanya interior yang terlihat.
+
+## Saat arah sulit dibaca
+
+Tulis nama dan arah gerak, perpindahan fisik kamera terhadap jangkar, lalu perubahan visual sepanjang lintasan. Untuk tiny house yang dimulai dari depan-kanan, kamera mundur sambil bergeser ke kiri mengitari teras. Dinding kanan makin sempit, fasad makin frontal, lalu sisi kiri mulai terlihat. Turunkan urutan sisi dari gambar aktual. Bedakan perpindahan posisi, putaran arah pandang dan arah objek di layar. Gunakan panjang fokus tetap dan penanda paralaks bila membantu. Gerak simultan tetap mengikuti Template B.

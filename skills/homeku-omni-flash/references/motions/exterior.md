@@ -23,3 +23,5 @@
 | `Orbit + Pan → Dolly + Orbit + Pan → Dolly` | 1× | **Maju** saat fasad perlu diputar dari sudut wide, diikuti pendekatan sambil menjaga arah pandang, lalu maju ke akses. |
 | `Orbit + Pan → Dolly + Orbit + Pan → Dolly + Pedestal Down` | 1× | **Maju** saat gambar awal berada tinggi dan mencakup lanskap, lalu kamera melengkung mendekat sebelum maju sambil turun ke fasad dan teras. |
 | `Orbit + Pan → Dolly + Orbit → Dolly` | 1× | **Maju** saat ingin menata sudut tiga perempat terlebih dahulu, mendekat dengan busur, lalu maju untuk memperjelas pintu atau tangga. |
+
+**Contoh produksi untuk `Dolly + Orbit`.** Kamera mundur sambil mengitari teras ke kiri. Periksa perubahan sisi fasad menurut posisi awal. [Contoh orbit eksterior](../tested-prompts.md#exterior--strong-orbit-left--dolly-out-with-visual-motion-anchoring)

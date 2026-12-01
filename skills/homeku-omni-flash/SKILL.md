@@ -22,7 +22,17 @@ Sebelum mengirim, baca ulang **setiap judul**: setelah nomor harus ada titik dua
 
 ## Tentukan masukan dan tahap
 
-Satu gambar biasanya menjadi frame awal satu take. Dua gambar biasanya menjadi awal dan akhir satu klip dua shot. Ikuti fungsi gambar dalam brief, termasuk dua referensi untuk satu take. Untuk banyak gambar, pakai pengelompokan pengguna dan tanyakan pasangan yang belum jelas. Untuk ulasan teks saja, sebut batas penilaian visual.
+Pilih mode dari peran gambar dan perjalanan yang diminta.
+
+| Brief | Hasil |
+| --- | --- |
+| Satu foto awal | Satu take dari foto itu. |
+| Dua frame ujung satu perjalanan, misalnya melewati pintu | Dual-Frame Single Take: satu prompt, satu lintasan dari Start Frame ke End Frame. |
+| Dua gambar dengan permintaan IN–OUT atau hard cut | Dual-Frame Two-Shot IN–OUT: satu prompt, dua shot, satu hard cut. |
+| Foto kedua hanya untuk material atau detail | Gunakan sebagai acuan pendukung. Ikat sebagai End Frame hanya jika brief menetapkannya. |
+| Dua foto tanpa fungsi yang jelas | Tanyakan sekali apakah kamera berjalan terus antara kedua foto atau berpindah shot lewat cut. Tunggu jawabannya. |
+
+Untuk banyak gambar, ikuti pengelompokan brief. Untuk ulasan teks, sebut batas penilaian visual. Jika pengguna meminta beberapa klip disambung, buka [panduan sambungan klip](references/chained-continuous-take.md) dan pilih pola katalog per klip.
 
 | Permintaan saat ini | Langkah |
 | --- | --- |

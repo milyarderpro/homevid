@@ -2,6 +2,8 @@
 
 Periksa permintaan pengguna lebih dulu. Tentukan tujuan visual, komposisi awal dan akhir, objek acuan, ruang lewat, benda yang menghalangi, dan apa yang perlu terungkap. Jelaskan dua atau tiga temuan gambar yang menentukan keputusan. Jika gambar belum tersedia, minta gambar atau deskripsi framing, penghalang, dan jalur. Dengan deskripsi saja, tandai penilaian sebagai bersyarat.
 
+Untuk dua frame ujung satu take, cocokkan posisi, tinggi, arah pandang, bukaan, ruang bebas dan susunan benda di balik bukaan. Jika dari luar dapur tampak tepat di balik pintu padahal foto dalam menunjukkan ruang tamu di antaranya, jelaskan perbedaan dan minta keterangan atau pasangan gambar yang sesuai sebelum menulis prompt. Untuk rangkaian, periksa kedua ujung setiap sambungan dalam arah tayang.
+
 ## Gerakan yang belum dinilai
 
 Untuk usulan pengguna, periksa kecocokan dengan pola area dan kelayakan visual secara terpisah. Jika usulan berada di luar katalog, jelaskan statusnya. Saat memberi rekomendasi, tetap dahulukan pola terdaftar yang memenuhi brief. Jika pengguna secara khusus menetapkan gerakan, nilai terhadap tujuan itu dan jelaskan bila pola katalog tidak memenuhinya. Untuk **Orbit Left + Dolly-In**, tentukan objek yang dikelilingi, sisi kiri relatif terhadap kamera awal, ruang di sepanjang busur yang makin mendekat, dan framing yang bisa dicapai. Cari perubahan perspektif terhadap jangkar dan pergeseran objek depan terhadap latar. Lorong lurus yang terlihat hanya mendukung gerak maju. Ruang di luar frame belum diketahui. Sampaikan dasar penilaian:

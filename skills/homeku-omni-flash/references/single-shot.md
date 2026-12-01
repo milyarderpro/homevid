@@ -17,3 +17,9 @@ Gunakan tabel saat menyusun rangkaian asli atau saat perangkat dan durasinya ses
 | 03. Dapur — B / Shot 03 | 4 detik | 3D gimbal, 24mm wide-angle | Maju brisk sambil accelerating pan kiri 25°, 2× mendekat, melewati kulkas foreground dan bergeser melewati pusat kompor. | Pakai langsung — In |
 | 04. Kamar tidur — B / Shot 04 | 4 detik | 3D gimbal, 18mm ultra-wide-angle | Maju smoothly melalui gentle curved inward arc, pan kuat kontinu kiri 30°, 1.5× mendekat, bergeser melewati pusat tempat tidur. | Reverse + Mute — Out |
 | 05. Kamar mandi/laundry — B / Shot 05 | 4 detik | 3D gimbal, 24mm wide-angle | Maju brisk, pan steady kontinu kanan 15°, 2× mendekat, lalu easing ke komposisi akhir. | Pakai langsung — In |
+
+## Dual-Frame Single Take
+
+Pada Frames to Video pasang Start Frame dan End Frame sesuai brief. Ikat keduanya dalam satu prompt Inggris. Sebut komposisi awal, pendekatan ke bukaan, gerak melewati ambang, dan detail ruang yang terungkap sampai posisi, tinggi, perspektif serta komposisi akhir. Jaga satu lintasan tanpa cut atau dissolve. Pilih Template A atau B sesuai hubungan waktu antar gerak.
+
+Jika frame akhir meleset, periksa dulu kecocokan ruang dan kedua ujung. Bila layak, tawarkan percobaan menukar kedua gambar serta membalik arah lintasan. Pilih pakai langsung atau Reverse + Mute sesuai arah tayang. Untuk pembuka dari foto luar yang digenerate mundur menuju wide, reverse menghasilkan gerak masuk dari wide dan berakhir pada foto luar.
