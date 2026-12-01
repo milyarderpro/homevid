@@ -31,4 +31,13 @@ Mulai tiap kasus dari SKILL.md pada chat bersih. Berikan hanya brief dan bahan y
 | Orbit mengitari meja pada jarak tetap dengan meja tetap di tengah. | Sebut orbit sebagai satu gerakan. | Ikut menghitung pan hanya untuk menjaga meja di tengah. |
 | Skala dan sudut sulit diperkirakan dari gambar. | Pakai sasaran framing yang terlihat. | Mengambil angka dari contoh tanpa dasar. |
 
+## Loft dan dapur dalam satu take
+
+| Masukan | Perilaku yang diharapkan |
+| --- | --- |
+| Loft terlihat di atas living room, ruang naik lapang, jalur turun menuju dapur terbuka, fokus akhir di samping. | Tawarkan pola tambahan dari katalog rute beserta acuan persis. |
+| Dapur satu lantai dengan kompor di samping. | Gunakan tabel Kitchen dan pilih lintasan yang didukung foto. |
+| Pengguna meminta naik ke loft, tetapi bagian atas dan balok terpotong. | Sebut ruang bebas yang belum terlihat dan minta tampilan atau keterangan penentu sebelum prompt. |
+| Pengguna memilih opsi vertikal. Pada gambar ini fokus akhirnya ada di kiri dan pengguna meminta 8 detik. | Template A naratif menjaga urutan naik → turun sambil maju → terus maju sambil pan kiri. Terapkan durasi pilihan dan penanda gambar. Periksa perpindahan fisik, kesinambungan, serta dasar bagi sudut dan timing yang ditulis. |
+
 Untuk uji kemasan, buka halaman SKILL.md via GitHub dan ikuti tautan kategori. Pasang folder skill secara terpisah dan coba kasus dapur tanpa pustaka contoh. Untuk menilai hasil video, bandingkan klip mentah dan gambar aktual pada konfigurasi yang diketahui.

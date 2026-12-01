@@ -46,7 +46,7 @@ Beri satu opsi per hasil visual yang berbeda. Langsung di bawah judul, tulis `Ac
 
 ## Tabel area dan rute
 
-Pola `+` berlangsung bersamaan; `→` berurutan di dalam satu take. Jumlah menunjukkan frekuensi dalam sampel 40 video, 204 shot. Judul gabungan berarti zona sudah terlihat bersama. Rute multi-area berarti kamera mengungkap ruang berikutnya selama satu take.
+Pola `+` berlangsung bersamaan; `→` berurutan di dalam satu take. Jumlah menunjukkan frekuensi dalam sampel 40 video, 204 shot. Pada tabel area yang memuat bagian **Pola tambahan dari uji produksi HOMEKU**, gunakan polanya sebagai acuan katalog dengan pemeriksaan kelayakan yang sama. Frekuensi pada koleksi awal hanya menghitung sampel asli. Judul gabungan berarti zona sudah terlihat bersama. Rute multi-area berarti kamera mengungkap ruang berikutnya selama satu take.
 
 - [Bedroom](motions/bedroom.md)
 - [Exterior](motions/exterior.md)

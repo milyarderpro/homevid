@@ -8,3 +8,9 @@
 6. Akhiri dengan ambience sesuai ruang atau musim dan penutup HOMEKU `smooth floating motion, no footsteps, no music, no dialogue`.
 
 Sajikan **rencana terpilih** dan **prompt siap generate**. Di luar blok, cantumkan kembali acuan katalog atau alasan usulan di luar katalog dari opsi terpilih, lalu ringkas durasi UI, lensa, fokus akhir, dan pemakaian. Bahas riwayat pengujian hanya ketika pengguna menanyakannya. Di dalam satu blok per klip berikan seluruh prompt bahasa Inggris tanpa placeholder. Cocokkan setiap klausa dengan pilihan pengguna, termasuk hubungan simultan atau berurutan, arah, tempo, awal fase, sudut, target ukuran tampak objek, dan framing akhir. Untuk permintaan teks siap salin, ringkas metadata. Satu prompt untuk satu generate awal.
+
+## Jika perubahan tinggi menjadi tujuan utama
+
+Sebut tinggi awal, patokan tinggi yang terlihat, dan perubahan perspektif yang diharapkan. Contohnya, saat kamera naik, permukaan kasur di balik pagar loft makin terlihat. Untuk kenaikan vertikal murni, pertahankan posisi horizontal serta panjang fokus sesuai rencana. Beri fase naik waktu yang cukup agar terbaca. Lanjutkan fase berikutnya dari posisi, elevasi dan arah pandang terakhir, lalu tetapkan penanda untuk akhir penurunan, misalnya tinggi meja dapur.
+
+Untuk sensasi terbang di dalam rumah, jelaskan perpindahan fisik sudut pandang kamera. Bila penyebutan drone membuat perangkat muncul di gambar, gunakan redaksi `Single unbroken continuous 3D gimbal take` dan arahkan agar hanya interior yang terlihat.
